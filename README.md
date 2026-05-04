@@ -1,5 +1,4 @@
-# Project-Email-SMS-Spam-Classification-Using-TensorFlow
-# Email/SMS Spam Classification Using TensorFlow 📩
+# Project-Email-SMS-Spam-Classification-Using-TensorFlow📩
 
 An end-to-end Natural Language Processing (NLP) deep learning model built to classify incoming messages as either "Spam" or "Ham" (Legitimate). 
 
